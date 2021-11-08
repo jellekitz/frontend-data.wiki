@@ -9,3 +9,19 @@ Welcome to the frontend-data wiki!
 ### Week 1
 
 * [Ma 8 nov](https://github.com/jellekitz/frontend-data/wiki/Ma-8-nov)
+* [Di 9 nov](https://github.com/jellekitz/frontend-data/wiki/Di-9-nov)
+* [Wo 10 nov](https://github.com/jellekitz/frontend-data/wiki/Wo-10-nov)
+* [Do 11 nov](https://github.com/jellekitz/frontend-data/wiki/Do-11-nov)
+* [Vr 12 nov](https://github.com/jellekitz/frontend-data/wiki/Vr-12-nov)
+
+### Week 2
+
+* [Ma 15 nov](https://github.com/jellekitz/frontend-data/wiki/Ma-15-nov)
+* [Di 16 nov](https://github.com/jellekitz/frontend-data/wiki/Di-16-nov)
+* [Wo 17 nov](https://github.com/jellekitz/frontend-data/wiki/Wo-17-nov)
+* [Do 18 nov](https://github.com/jellekitz/frontend-data/wiki/Do-18-nov)
+* [Vr 19 nov](https://github.com/jellekitz/frontend-data/wiki/Vr-19-nov)
+
+## Rubric
+
+* [Rubric](https://github.com/jellekitz/frontend-data/wiki/Rubric)

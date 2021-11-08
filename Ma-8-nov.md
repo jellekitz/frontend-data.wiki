@@ -20,4 +20,4 @@ Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkome
 </svg>
 ```
 
-<img src="https://user-images.githubusercontent.com/15923433/140729008-6ca5435c-ba4a-404f-bfc6-06dd0e98277d.png" alt="circle" width="100"
+<img src="https://user-images.githubusercontent.com/15923433/140729008-6ca5435c-ba4a-404f-bfc6-06dd0e98277d.png" alt="circle" width="100" />

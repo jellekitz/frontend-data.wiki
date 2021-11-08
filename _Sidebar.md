@@ -8,7 +8,7 @@
 
 ## Logboek
 
-## Week 1
+### Week 1
 
 * [Ma 8 nov](https://github.com/jellekitz/frontend-data/wiki/Ma-8-nov)
 * [Di 9 nov](https://github.com/jellekitz/frontend-data/wiki/Di-9-nov)
@@ -16,7 +16,7 @@
 * [Do 11 nov](https://github.com/jellekitz/frontend-data/wiki/Do-11-nov)
 * [Vr 12 nov](https://github.com/jellekitz/frontend-data/wiki/Vr-12-nov)
 
-## Week 2
+### Week 2
 
 * [Ma 15 nov](https://github.com/jellekitz/frontend-data/wiki/Ma-15-nov)
 * [Di 16 nov](https://github.com/jellekitz/frontend-data/wiki/Di-16-nov)

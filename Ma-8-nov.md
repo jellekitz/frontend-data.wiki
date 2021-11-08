@@ -1,4 +1,4 @@
-Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkomen zeg maar.
+Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkomen zeg maar. Bij deze opdrachten was het de bedoeling een beetje bekend te raken met SVG's. Hieronder ben ik een beetje wezen spelen met de SVG's.
 
 ## Opdracht 1
 
@@ -34,4 +34,8 @@ Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkome
 
 ## Opdracht 2
 
+**Stijl een SVG: neem bijvoorbeeld de afbeelding uit deze repo: https://github.com/Razpudding/svg-experiment en stijl deze met CSS. Geef de afbeelding kleur, probeer kleurverloopjes uit, maak de afbeelding responsive, voeg animatie toe, ga wild!**
+
 <img src="https://user-images.githubusercontent.com/15923433/140734988-0eb84e07-792e-416b-8c1f-6b8fa77171e5.png" alt="budha" width="250" />
+
+![Iris-08-11-2021](https://user-images.githubusercontent.com/15923433/140760082-b52fdd73-b9d6-4821-9458-f8163770fc23.gif)

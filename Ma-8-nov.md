@@ -34,3 +34,4 @@ Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkome
 
 ## Opdracht 2
 
+<img src="https://user-images.githubusercontent.com/15923433/140734988-0eb84e07-792e-416b-8c1f-6b8fa77171e5.png" alt="budha" width="500" />

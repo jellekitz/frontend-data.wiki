@@ -38,4 +38,4 @@ Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkome
 
 <img src="https://user-images.githubusercontent.com/15923433/140734988-0eb84e07-792e-416b-8c1f-6b8fa77171e5.png" alt="budha" width="250" />
 
-![Iris-08-11-2021](https://user-images.githubusercontent.com/15923433/140760082-b52fdd73-b9d6-4821-9458-f8163770fc23.gif)
+<img src="https://user-images.githubusercontent.com/15923433/140760082-b52fdd73-b9d6-4821-9458-f8163770fc23.gif" alt="budha gif" width="250" />

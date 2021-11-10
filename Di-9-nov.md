@@ -33,3 +33,7 @@ Hieronder zie je het resultaat:
 Wanneer je op "geen alcohol" klikt dan krijg je alleen het aantal cocktails te zien die geen alcohol bevatten.
 
 <img src="https://user-images.githubusercontent.com/15923433/141168136-b9506804-cd98-4520-ab95-26b3f23720a1.png" alt="oefening-2 filter" width="500" />
+
+## Check-out
+* **Vandaag** ben ik aan de slag gegaan met de tutorial voor het maken van een bar chart.
+* **Morgen** wil ik deze opschonen en stylen, mocht er tijd over zijn dan wil ik alvast een begin maken aan de eindopdracht.

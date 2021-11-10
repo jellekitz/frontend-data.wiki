@@ -40,6 +40,12 @@ Vandaag zijn we begonnen met de oefen opdrachten voor dit vak, een beetje inkome
 
 <img src="https://user-images.githubusercontent.com/15923433/140760082-b52fdd73-b9d6-4821-9458-f8163770fc23.gif" alt="budha gif" width="250" />
 
+## Oefenen met D3
+
+Ik kon het toch weer niet laten, daarom ben ik met HTML elementen wezen tekenen dmv D3, ik heb dummy data aangemaakt en dmv deze data heb ik de volgende bar chart weten te creëren:
+
+<img src="https://user-images.githubusercontent.com/15923433/141170039-94dfd70d-e1b3-44e0-9d43-fcc986a419cb.png" alt="oefenen-d3" width="500" />
+
 ## Check-out
 * **Vandaag** heb ik verschillende oefeningen gedaan met svg's.
 * **Morgen** gaan we beginnen met d3

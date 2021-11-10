@@ -21,3 +21,11 @@ ipv:
 ``` javascript
 d3.json()
 ```
+
+En dat... Werkt natuurlijk niet.
+
+Hieronder zie je het resultaat:
+
+<img src="https://user-images.githubusercontent.com/15923433/141167944-4bc5cb1c-2636-4c7b-b969-dc664ca78676.png" alt="oefening-2" width="500" />
+
+<img src="https://user-images.githubusercontent.com/15923433/141168136-b9506804-cd98-4520-ab95-26b3f23720a1.png" alt="oefening-2 filter" width="500" />

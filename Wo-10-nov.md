@@ -4,4 +4,4 @@ Daarna heb ik de eerste stappen gezet tot mijn eindproduct voor deze twee weken.
 
 ## Check-out
 * **Vandaag** heb ik wat refactoring uitgevoerd van me code en heb ik een start gemaakt met de eindopdracht.
-* **Morgen** 
+* **Morgen** wil ik een plan maken hoe ik de eindopdracht ga uitvoeren.

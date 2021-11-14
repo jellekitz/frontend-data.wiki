@@ -32,5 +32,6 @@ Met d3. roep ik de 3d libary aan, ik selecteer alle nodes met de .filter-us-only
 
 * Ik maak een constante checked aan daar stop ik het de node aan die aangeroepen word door de class .filter-us-only alleen wanneer deze is aangevinkt (input veld). 
 * Ik maak een constante aan genaamd name, daar stop ik de value van het attribuut name in.
-* 
+* Daarna maak ik nog een constante aan genaamd "filteredData", daar stop ik een zoekterm / filter in die kijkt of het type dezelfde naam heeft als de variabele name.
+* Als laatste maak ik een if statement aan, als het input veld "checked" is, oftewel true dan voert hij de update functie uit. Wanneer dit niet zo is voert hij de remove functie uit.
 

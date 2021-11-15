@@ -35,3 +35,6 @@ Met d3. roep ik de 3d libary aan, ik selecteer alle nodes met de .filter-us-only
 * Daarna maak ik nog een constante aan genaamd "filteredData", daar stop ik een zoekterm / filter in die kijkt of het type dezelfde naam heeft als de variabele name.
 * Als laatste maak ik een if statement aan, als het input veld "checked" is, oftewel true dan voert hij de update functie uit. Wanneer dit niet zo is voert hij de remove functie uit.
 
+## Check-out
+* **Vandaag** heb ik mijn eindopdracht grotendeels af, naja af is het nooit maar de basis functionaliteit staat.
+* **Morgen** wil ik de code zover mogelijk refactoren zodat ik wat meer overzicht heb in mijn code.

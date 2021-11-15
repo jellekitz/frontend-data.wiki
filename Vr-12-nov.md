@@ -37,4 +37,4 @@ Met d3. roep ik de 3d libary aan, ik selecteer alle nodes met de .filter-us-only
 
 ## Check-out
 * **Vandaag** heb ik mijn eindopdracht grotendeels af, naja af is het nooit maar de basis functionaliteit staat.
-* **Morgen** wil ik de code zover mogelijk refactoren zodat ik wat meer overzicht heb in mijn code.
+* **Volgende week** wil ik de code zover mogelijk refactoren zodat ik wat meer overzicht heb in mijn code.

@@ -49,3 +49,7 @@ const remove = (new_data) => {
 ```
 
 <img src="https://user-images.githubusercontent.com/15923433/141978943-d7e7a7f7-6751-49f0-ab2f-fa2edde4d1da.gif" alt="" width="500" />
+
+## Check-out
+* **Vandaag** is het eindelijk gelukt om de transitie op het verwijderen werkend te krijgen, verder heb ik sommige functies een klein beetje kunnen refactoren.
+* **Morgen** ga ik daar mee verder en wil ik zoveel mogelijk proberen af te ronden zodat ik woensdag annotaties kan gaan schrijven.

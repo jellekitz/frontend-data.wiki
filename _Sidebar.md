@@ -4,8 +4,8 @@
 
 ## Documentatie 📝
 
-* 🖼️[SVG](https://github.com/jellekitz/frontend-data/wiki/SVG)
-* 📊[D3](https://github.com/jellekitz/frontend-data/wiki/D3)
+* 🖼️ [SVG](https://github.com/jellekitz/frontend-data/wiki/SVG)
+* 📊 [D3](https://github.com/jellekitz/frontend-data/wiki/D3)
 
 ## Logboek 📖
 

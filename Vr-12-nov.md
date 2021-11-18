@@ -35,6 +35,25 @@ Met d3. roep ik de 3d libary aan, ik selecteer alle nodes met de .filter-us-only
 * Daarna maak ik nog een constante aan genaamd "filteredData", daar stop ik een zoekterm / filter in die kijkt of het type dezelfde naam heeft als de variabele name.
 * Als laatste maak ik een if statement aan, als het input veld "checked" is, oftewel true dan voert hij de update functie uit. Wanneer dit niet zo is voert hij de remove functie uit.
 
+## Dash function 
+
+Omdat ik het type ingrediënt ook als id wil meegeven moeten alle spaties veranderd worden in een -. Dit heb ik met de volgende functie gedaan:
+
+```javascript
+const addDash = (array) => {
+  const emptyArray = [];
+
+  array.forEach((str) => {
+    const addDash = str.replaceAll(" ", "-");
+    emptyArray.push(addDash);
+  });
+
+  return emptyArray;
+};
+```
+
+Voor elke string die ik mee geef verander ik alle spaties voor een -. Deze push ik vervolgens in een lege array die ik heb aangemaakt zodat ik deze later weer kan aanroepen.
+
 ## Check-out
 * **Vandaag** heb ik mijn eindopdracht grotendeels af, naja af is het nooit maar de basis functionaliteit staat.
 * **Volgende week** wil ik de code zover mogelijk refactoren zodat ik wat meer overzicht heb in mijn code.

@@ -21,3 +21,14 @@ const sum =
 
 d3.select(".filter").data(new_data).append("p").text(sum);
 ```
+
+* Als eerste maak ik een standaard zin aan.
+* Vervolgens maak ik een lege array aan zodat ik daar alle values ik kan stoppen.
+* Per object in de meegegeven array (deze code speelt zich namelijk af in de filter functie) daar vraag ik de .value van op.
+* Deze stop ik in de valueArray
+* Daarna maak ik een sommetje die alles bij elkaar optelt.
+* Vervolgens display ik deze som in het filter.
+
+## Check-out
+* **Vandaag** heb ik het filter aangepast en de wiki wat bijgewerkt voor de deadline.
+* **Morgen** wil ik gaan beginnen met refactoren.

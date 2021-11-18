@@ -6,4 +6,4 @@ Verder heb ik de readme en uiteraard deze wiki afgemaakt. Bekijk [hier](https://
 
 ## Check-out
 * **Vandaag** heb ik de laatste puntjes op de i gezet.
-* **Morgen** hebben we het assesment
+* **Morgen** hebben we het assesment.

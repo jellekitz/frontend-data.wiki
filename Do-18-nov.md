@@ -1,1 +1,3 @@
-...
+Vandaag ben ik bezig geweest met de laatste styling klusjes voor de eindoplevering. Het eindresultaat ziet er als volgt uit:
+
+<img src="https://user-images.githubusercontent.com/15923433/142426713-e036dc61-5a20-4170-afed-27bbfbd20a22.gif" />

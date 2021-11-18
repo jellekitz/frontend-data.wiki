@@ -49,3 +49,7 @@ const g = d3
 ```
 
 Door de code meer op te delen ziet het er al een stuk logischer uit.
+
+## Check-out
+* **Vandaag** ben ik bezig geweest met annoteren en refactoren
+* **Morgen** wil ik de laatste puntjes op de i zetten, mbt stylen, wiki, readme etc

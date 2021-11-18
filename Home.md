@@ -1,4 +1,8 @@
-Welcome to the frontend-data wiki!
+# Wiki van Frontend data
+
+In deze wiki zal ik mijn vooruitgang bijhouden omtrent het vak "frontend data". De komende twee weken hou ik mijn proces bij per dag, zo kun je precies per dag bekijken waar ik ben gebleven en waar ik tegen aan liep. Naast me proces heb ik ook het één en ander gedocumenteerd omtrent D3, dit vind je bij "documentatie".
+
+De bedoeling van deze twee weken is het verder gaan met de schoongemaakte data van het vorige vak en deze te visualiseren tot een data visualisatie. Ik heb gekozen om voor een spatial chart te gaan. Mijn API is namelijk [thecocktaildb](https://www.thecocktaildb.com/), en dit gevoel wil ik zoveel mogelijk terug brengen in de chart.
 
 ## Documentatie 📝
 

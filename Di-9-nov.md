@@ -22,7 +22,7 @@ ipv:
 d3.json()
 ```
 
-En dat... Werkt natuurlijk niet.
+En dat... Werkt natuurlijk niet als je met een JSON bestand werkt.
 
 Hieronder zie je het resultaat:
 

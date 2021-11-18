@@ -47,5 +47,5 @@ Ik kon het toch weer niet laten, daarom ben ik met HTML elementen wezen tekenen 
 <img src="https://user-images.githubusercontent.com/15923433/141170039-94dfd70d-e1b3-44e0-9d43-fcc986a419cb.png" alt="oefenen-d3" width="500" />
 
 ## Check-out
-* **Vandaag** heb ik verschillende oefeningen gedaan met svg's.
-* **Morgen** gaan we beginnen met d3
+* **Vandaag** heb ik verschillende oefeningen gedaan met svg's en ben ik begonnen met het oefen in [D3](https://github.com/jellekitz/frontend-data/wiki/D3).
+* **Morgen** gaan we [D3](https://github.com/jellekitz/frontend-data/wiki/D3) behandelen.
